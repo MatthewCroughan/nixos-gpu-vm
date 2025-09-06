@@ -1,0 +1,3 @@
+# Usage
+
+nix run .#vmScript
